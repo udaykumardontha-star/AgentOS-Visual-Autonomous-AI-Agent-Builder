@@ -1,0 +1,11 @@
+.env
+.venv
+node_modules
+.next
+__pycache__
+.pytest_cache
+*.pyc
+dist
+coverage
+chroma
+postgres-data

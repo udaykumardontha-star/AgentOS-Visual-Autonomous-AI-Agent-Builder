@@ -1,0 +1,46 @@
+@import "@xyflow/react/dist/style.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 42 20% 97%;
+  --foreground: 212 28% 13%;
+  --card: 0 0% 100%;
+  --card-foreground: 212 28% 13%;
+  --primary: 187 84% 32%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 24 94% 57%;
+  --secondary-foreground: 20 14% 8%;
+  --muted: 210 18% 92%;
+  --muted-foreground: 212 14% 38%;
+  --accent: 76 45% 48%;
+  --accent-foreground: 86 25% 12%;
+  --destructive: 0 73% 51%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 210 16% 84%;
+  --input: 210 16% 84%;
+  --ring: 187 84% 32%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+.react-flow__node {
+  border-radius: 8px;
+  border: 1px solid hsl(var(--border));
+  background: white;
+  box-shadow: 0 10px 25px rgb(20 29 38 / 8%);
+}
